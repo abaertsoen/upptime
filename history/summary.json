@@ -5,7 +5,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.briefpoint.fr.ico",
     "slug": "brief-point",
     "status": "down",
-    "uptime": "66.77%",
+    "uptime": "66.74%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -16,7 +16,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 298,
+      "2027-01-01": 319,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -379,8 +380,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -395,10 +395,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "97.21%",
     "time": 636,
-    "timeDay": 727,
-    "timeWeek": 635,
-    "timeMonth": 669,
-    "timeYear": 636,
+    "timeDay": 562,
+    "timeWeek": 640,
+    "timeMonth": 666,
+    "timeYear": 635,
     "dailyMinutesDown": {
       "2026-06-04": 66,
       "2026-06-05": 220,
@@ -462,7 +462,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.infochat.fr.ico",
     "slug": "infochat",
     "status": "down",
-    "uptime": "20.80%",
+    "uptime": "20.79%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -473,7 +473,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 298,
+      "2027-01-01": 319,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -836,8 +837,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -846,16 +846,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/jv360.fr.ico",
     "slug": "jv-360",
     "status": "down",
-    "uptime": "75.89%",
+    "uptime": "75.86%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
     "uptimeYear": "43.87%",
     "time": 13549,
-    "timeDay": 19883,
-    "timeWeek": 19637,
-    "timeMonth": 19644,
-    "timeYear": 11288,
+    "timeDay": 19509,
+    "timeWeek": 19642,
+    "timeMonth": 19640,
+    "timeYear": 11287,
     "dailyMinutesDown": {
       "2026-05-15": 729,
       "2026-05-14": 1440,
@@ -991,8 +991,8 @@
       "2026-01-04": 1440,
       "2026-01-03": 1440,
       "2026-01-02": 1440,
-      "2026-01-01": 1440,
-      "2026-12-31": 298,
+      "2027-01-01": 319,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -1076,11 +1076,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "97.23%",
-    "time": 705,
-    "timeDay": 845,
-    "timeWeek": 1039,
-    "timeMonth": 928,
-    "timeYear": 708,
+    "time": 707,
+    "timeDay": 2332,
+    "timeWeek": 1301,
+    "timeMonth": 972,
+    "timeYear": 710,
     "dailyMinutesDown": {
       "2026-06-04": 221,
       "2026-06-05": 220,
@@ -1154,7 +1154,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 298,
+      "2027-01-01": 320,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -1517,8 +1518,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -1533,9 +1533,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "97.18%",
     "time": 652,
-    "timeDay": 684,
-    "timeWeek": 665,
-    "timeMonth": 647,
+    "timeDay": 504,
+    "timeWeek": 658,
+    "timeMonth": 643,
     "timeYear": 652,
     "dailyMinutesDown": {
       "2026-06-06": 17,
@@ -1606,10 +1606,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "97.13%",
     "time": 2738,
-    "timeDay": 2848,
-    "timeWeek": 4449,
-    "timeMonth": 4550,
-    "timeYear": 2795,
+    "timeDay": 892,
+    "timeWeek": 3702,
+    "timeMonth": 4435,
+    "timeYear": 2804,
     "dailyMinutesDown": {
       "2026-06-03": 377,
       "2026-06-04": 446,
